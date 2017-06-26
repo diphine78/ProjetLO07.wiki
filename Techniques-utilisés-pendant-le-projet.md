@@ -19,3 +19,7 @@
 1. [import] utiliser le formulaire de type "enctype="multipart/form-data" pour upload les fichiers.
 2. [import] utiliser $_FILES[*.csv] pour récupérer le fichier.
 3. [import] utiliser la fonction "file_get_contents" pour lire le contenue de fichier.
+4. [import] utiliser la fonction "preg_split" dans PHP pour diviser la chaîne de caractère par une expression régulière. 
+5. [export] utiliser la fonction "fputcsv" pour écrire les données dans un fichier CSV.
+6. [export] utiliser "header('Content-Disposition: attachment; filename=NOM_Prenom.csv;')" pour rendre le navigateur télécharger le fichier CSV automatiquement. 
+7. [export] utiliser la fonction "fpassthru" pour affiche le reste des données dans le fichier CSV.
